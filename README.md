@@ -161,7 +161,7 @@ source files listed in `tools/build_data.py`.
 ## Files
 
 ```
-index.html        one page
+play.html        one page
 js/maths.js       distributions, the R estimator, the eigenvalue
 js/world.js       the data file turned into arrays the engine runs on
 js/viruses.js     five kinds of virus, drawn fresh each game
@@ -179,3 +179,7 @@ tools/            the data pipeline
 ## Licence
 
 Code: MIT. The data keeps the licences above.
+
+## The start page
+
+`index.html` is the start page: what this is, how to use it, then Start. The project itself is `play.html` beside it. The start page is written by [`start/make.mjs`](https://github.com/amogh-code/amogh-code.github.io/tree/main/start) in the home page repo, so change it there. Links with a `?` or `#` skip straight to `play.html`.

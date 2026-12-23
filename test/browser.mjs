@@ -1,7 +1,7 @@
 // Opens the real page in a real browser, plays it, and saves pictures to test/out.
 import { chromium } from "/opt/node-tools/node_modules/playwright/index.mjs";
 import { mkdirSync } from "node:fs";
-const base = process.env.BASE || "http://localhost:8731/";
+const base = process.env.BASE || "http://localhost:8731/play.html";
 mkdirSync(new URL("./out/", import.meta.url), { recursive: true });
 const out = new URL("./out/", import.meta.url).pathname;
 const errs = [];

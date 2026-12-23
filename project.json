@@ -1,6 +1,7 @@
 {
   "title": "Pandemic Room",
   "words": "Govern outbreaks",
+  "play": "play.html",
   "what": [
     "A new virus lands at an airport in India and you are the one in the chair.",
     "You decide what to close, how hard to test and who gets the first doses, day by day, across 723 districts and 1.43 billion people drawn as 286,005 dots. The catch is the one every health minister lives with: the reports in front of you describe infections from about a week ago, so every decision is made on a photograph of last Tuesday.",
@@ -11,7 +12,6 @@
     { "src": "shots/room.jpg", "say": "The room: switches, dials and a paper recorder whose pen lags twelve days" },
     { "src": "shots/shift.jpg", "say": "Eight short shifts teach the instruments, one hand-moved picture at a time" },
     { "src": "shots/inquiry.jpg", "say": "The inquiry: what you saw against what was true" },
-    { "src": "shots/compare.jpg", "say": "Your outbreak re-run under five other doctrines, with exactly the same luck" },
     { "src": "shots/checks.jpg", "say": "28 checks against published results, run in your browser" }
   ],
   "use": [
